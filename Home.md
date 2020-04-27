@@ -9,7 +9,7 @@ It's at version 0 and very-much only for those who know their way around python 
 
 The user is presented with four lists in various colors.  Each column represents a list.  Going top to bottom, each column starts with the list's name, an input text field, the list contents, and lastly, a drop-down list.  An "Archive" button appears on the bottom and applies to all lists.
 
-The basic functionality is to add items to a list, type in the text box and then press <enter>.  To remove items from a list select the item and press <del> or <backspace>.  There is no re-ordering or moving of items between lists.  You can edit a list item in-place.  Any changes to a list forces all lists to be saved automatically.  There is no undo.
+The basic functionality is to add items to a list, type in the text box and then press <enter>.  To remove items from a list select the item and press delete or backspace.  There is no re-ordering or moving of items between lists.  You can edit a list item in-place.  Any changes to a list forces all lists to be saved automatically.  There is no undo.
 
 Archive will also delete items from lists but will copy the contents into an archive named Sean_achievements.txt as a list for the current day.
 
