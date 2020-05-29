@@ -24,6 +24,7 @@ The program is intended to always be running so you can quickly make changes to 
 See the README.TXT for how to customize this tool.
 
 Some color options below, and yes, you can make your own palette!
+
 Fresh Palette
 ![demo_0_8](https://github.com/seansms/seanslist/blob/master/SeansList_Demo_0_8_fresh.png)
 Hot Dog Palette
