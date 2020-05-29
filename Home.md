@@ -1,15 +1,15 @@
 Welcome to the seanslist wiki!
 # Sean's SuperList Wiki
 
-Version 0_8 pushed to master, now includes the creation of a config.yaml file to separate the configuration from the code.
+Version 0_8 now includes the creation of a config.yaml file to separate the configuration from the code.
 
 Sean's SuperList is a handy tool to make managing my work-world easier by making to-do lists and others ever-present.
 
 This code those who know their way around python 3 and their computer's file system.  It is based on the WxPython libraries which are supposed to work on Windows, Linux and Mac.  So far, I've only run it on Windows 10.
 
-![demo_0_7](https://github.com/seansms/seanslist/blob/master/SeansList_Demo_0_7.png)
+![demo_0_8](https://github.com/seansms/seanslist/blob/master/SeansList_Demo_0_8_default.png)
 
-The user is presented with four lists in various colors.  Each column represents a list.  Going top to bottom, each column starts with the list's name, an input text field, the list contents, and lastly, a drop-down list.  An "Archive" button appears on the bottom and applies to all lists.
+The user is presented with four lists in cool colors.  Each column represents a list.  Going top to bottom, each column starts with the list's name, an input text field, the list contents, and lastly, a drop-down list.  An "Archive" button appears on the bottom and applies to all lists.
 
 The basic functionality is to add items to a list, type in the text box and then press <enter>.  To remove items from a list select the item and press delete or backspace.  There is no re-ordering or moving of items between lists.  You can edit a list item in-place.  Any changes to a list forces all lists to be saved automatically.  There is no undo.
 
@@ -23,6 +23,15 @@ The program is intended to always be running so you can quickly make changes to 
 
 See the README.TXT for how to customize this tool.
 
+Some color options below, and yes, you can make your own palette!
+Fresh Palette
+![demo_0_8](https://github.com/seansms/seanslist/blob/master/SeansList_Demo_0_8_fresh.png)
+Hot Dog Palette
+![demo_0_8](https://github.com/seansms/seanslist/blob/master/SeansList_Demo_0_8_hotdog.png)
+Pro Palette
+![demo_0_8](https://github.com/seansms/seanslist/blob/master/SeansList_Demo_0_8_pro.png)
+Surf Palette
+![demo_0_8](https://github.com/seansms/seanslist/blob/master/SeansList_Demo_0_8_surf.png)
 
 
 
