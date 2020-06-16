@@ -9,13 +9,27 @@ No longer look in web pages, excel files or complicated file systems to remember
 
 ![demo_0_9](seanslist_0_9_main.png)
 
-The user is presented with four lists in cool colors.  Each column represents a list.  Going top to bottom, each column starts with the list's name, an input text field, the list contents, and lastly, a drop-down list.  An "Archive" button appears on the bottom and applies to all lists.
+The user is presented with four lists in cool colors.  Each column represents a list.  Going top to bottom, each column starts with the list's name, an input text field, the list contents, and lastly, a drop-down list.  "Achieve" and "New List" buttons appear below.
 
-The basic functionality is to add items to a list, type in the text box and then press <enter>.  To remove items from a list select the item and press delete or backspace.  There is no re-ordering or moving of items between lists.  You can edit a list item in-place.  Any changes to a list forces all lists to be saved automatically.  There is no undo.
+To add items to a list, type in the text box (it's right between the list title and the list) and then press <enter>.  To remove items from a list select the item and press delete or backspace.  There is no re-ordering or moving of items between lists (not yet, at least).  You can edit a list item in-place (click once, click again).  Any changes to a list forces all lists to be saved automatically (and backed up).
 
-Version 0_8 has a setup script called initialize.py.  From a command line, run py initialize.py.  This allows you to easily set the owner's name.  I recommend using your first name without any punctuation, but you can try it and see what happens.  Instead of files named "my_list" they will be personalized with the owner's name, annotated below as <owner>.  See readme.txt for more information.
+Version 0_9 has a quick configuration step the first time.
 
-Archive will also delete items from lists but will copy the contents into an archive named <owner>_achievements.txt as an easy way to list your achievements for the current day.
+![demo_0_9_startup](seanslist_0_9_startup.png)
+
+  I recommend using your first name without any punctuation and press Submit.  Your lists will now appear and you can start.
+
+The Achieve button copies the selected items in lists to <owner>_achievements.txt for the current day.  It will also delete items from lists, so be sure you only have items you want deleted selected.  If you make a mistake, you can recover from one of your backups.
+
+The New List button creates a new empty list in the fourth column.  Try to give your list a unique name, as this version relies on that as the key.
+
+![demo_0_9_newlist](seanslist_0_9_newlist.png)
+
+The Rename List feature is available by double clicking a list name (at the top).  Here, Rachel has doubl-clicked on the green/white Languages.
+
+![demo_0_9_rename](seanslist_0_9_renamelist.png)
+
+Files (on Windows) are stored in the c:\Users\<your windows username>\AppData\Local\Seanslist folder.  Here is where you'll find your lists in text files along with backups.
 
 All lists are stored in the file <owner>_lists.txt.  Each time a change is made, it is saved automatically and the previous version is saved as <owner>_list2.txt.  And <owner>_list2.txt is saved as <owner>_list3.txt etc.  If you make a mistake, you can stop the program and copy <owner>_list2.txt on top of <owner>_list.txt and start up again.  You MUST restart if you make any changes to the <owner>_lists.txt file outside of the program.
 
