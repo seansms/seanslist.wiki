@@ -48,3 +48,9 @@ Pro Palette
 Surf Palette
 ![demo_0_8](https://github.com/seansms/seanslist/blob/master/SeansList_Demo_0_8_surf.png)
 
+Download the Windows Installer here
+[setup seanslist_0_9](setup_seanslist.exe)
+
+Download the Windows Build here
+[build_0_9_01](build_0_9_01.7z)
+
