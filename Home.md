@@ -1,13 +1,13 @@
 Welcome to the seanslist wiki!
 # Sean's SuperList Wiki
 
-Version 0_8 now includes the creation of a config.yaml file to separate the configuration from the code.
+Version 0_9 is now available!
 
-Sean's SuperList is a handy tool to make managing my work-world easier by making to-do lists and others ever-present.
+Sean's SuperList is a handy tool to make managing my work-world easier by making my work-lists handy.
 
-This code those who know their way around python 3 and their computer's file system.  It is based on the WxPython libraries which are supposed to work on Windows, Linux and Mac.  So far, I've only run it on Windows 10.
+No longer look in web pages, excel files or complicated file systems to remember where your to-do and-other lists are.  Open your SuperList app and your lists are there.  It automatically saves and backs up files too!  But how does it look?  How does it work?
 
-![demo_0_8](https://github.com/seansms/seanslist/blob/master/SeansList_Demo_0_8_default.png)
+![demo_0_9](seanslist_0_9_main.png)
 
 The user is presented with four lists in cool colors.  Each column represents a list.  Going top to bottom, each column starts with the list's name, an input text field, the list contents, and lastly, a drop-down list.  An "Archive" button appears on the bottom and applies to all lists.
 
@@ -33,6 +33,4 @@ Pro Palette
 ![demo_0_8](https://github.com/seansms/seanslist/blob/master/SeansList_Demo_0_8_pro.png)
 Surf Palette
 ![demo_0_8](https://github.com/seansms/seanslist/blob/master/SeansList_Demo_0_8_surf.png)
-
-
 
