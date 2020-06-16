@@ -49,7 +49,7 @@ Surf Palette
 ![demo_0_8](https://github.com/seansms/seanslist/blob/master/SeansList_Demo_0_8_surf.png)
 
 Download the Windows Installer here
-[setup seanslist_0_9](setup_seanslist.exe)
+[setup seanslist_0_9](setup_seanslist.exe) Currently there's a bug with the icon and the exe after installation.  Find the exe, SeansList0.exe aka the main program, in Program Files (x86).  Double click on it and pin the program to your task-bar until I figure what went wrong.  Or use the build below.
 
 Download the Windows Build here
 [build_0_9_01](build_0_9_01.7z)
