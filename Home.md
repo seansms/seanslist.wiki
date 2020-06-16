@@ -54,4 +54,4 @@ Download the Windows Installer here
 Download the Windows Build here
 [build_0_9_01](build_0_9_01.7z)
 
-[build_0_9_01](build_0_9_01.zip)
+[build_0_9_01](build.zip)
